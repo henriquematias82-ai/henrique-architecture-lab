@@ -63,3 +63,9 @@ flowchart LR
 The governance input is fictitious and the rules are illustrative corporate controls, **not Microsoft compliance or licensing rules**. There is no connection to a real tenant. The orchestration case uses deterministic fixtures rather than live Claude, GPT or Gemini calls; it does not compare providers or claim model performance. The harness runs only known bundled Python candidates; it is not a sandbox for executing untrusted generated code.
 
 No proprietary solutions, client information, credentials, or customer data are included. No financial or productivity impact is claimed.
+
+## Related research
+
+A retrospective documentary study of seven Power Platform applications examining the evolution of AI-assisted software engineering towards an agentic factory. Open-access preprint, not peer-reviewed.
+
+Matias, H. (2026). *Da prática individual à fábrica agêntica: evolução de uma metodologia adaptativa de engenharia de software low-code assistida por inteligência artificial*. Preprint, Zenodo. https://doi.org/10.5281/zenodo.25618762
