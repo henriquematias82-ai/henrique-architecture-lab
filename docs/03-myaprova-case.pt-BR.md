@@ -23,3 +23,9 @@ Como o MyAprova é um projeto corporativo, seu código e seus dados não são pu
 O laboratório executou 17 testes automatizados e os três cenários esperados. Trata-se de um exemplo local determinístico, sem chamadas reais a Claude, GPT ou Gemini. Ele ilustra o princípio de qualidade que aplico à engenharia, não reproduz o código ou comprova o comportamento do MyAprova em produção.
 
 **Aprendizado:** o valor da IA em engenharia não está apenas no código que gera. Está na capacidade de entregar alterações rastreáveis, verificáveis e aderentes ao negócio.
+
+## Publicação científica relacionada
+
+Estudo documental retrospectivo de sete aplicações Power Platform, sobre a evolução da engenharia de software assistida por IA para uma fábrica de agentes. Preprint de acesso aberto, ainda não revisado por pares.
+
+Matias, H. (2026). *Da prática individual à fábrica agêntica: evolução de uma metodologia adaptativa de engenharia de software low-code assistida por inteligência artificial*. Preprint, Zenodo. https://doi.org/10.5281/zenodo.25618762
