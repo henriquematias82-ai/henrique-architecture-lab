@@ -1,0 +1,9 @@
+[
+  {"id":"APP-DEMO-001","name":"Purchase request","type":"app","environment":"PROD","solution_mode":"managed","owner_type":"team","sharing":"security_group","enabled":true,"connection_state":"healthy"},
+  {"id":"APP-DEMO-002","name":"Visitor registration","type":"app","environment":"DEV","solution_mode":"unmanaged","owner_type":"individual","sharing":"everyone","enabled":true,"connection_state":"healthy"},
+  {"id":"FLOW-DEMO-003","name":"Request notification","type":"flow","environment":"PROD","solution_mode":"unmanaged","owner_type":"individual","sharing":"restricted","enabled":true,"connection_state":"error"},
+  {"id":"FLOW-DEMO-004","name":"Archive completed requests","type":"flow","environment":"HOMO","solution_mode":"managed","owner_type":"team","sharing":"restricted","enabled":true,"connection_state":"unknown"},
+  {"id":"FLOW-DEMO-005","name":"Legacy import","type":"flow","environment":"PROD","solution_mode":"managed","owner_type":"team","sharing":"restricted","enabled":false,"connection_state":"error"},
+  {"id":"APP-DEMO-006","name":"Expense dashboard","type":"app","environment":"HOMO","solution_mode":"managed","owner_type":"team","sharing":"security_group","enabled":true,"connection_state":"healthy"},
+  {"id":"FLOW-DEMO-007","name":"Issue routing","type":"flow","environment":"PROD","solution_mode":"managed","owner_type":"team","sharing":"restricted","enabled":true,"connection_state":"healthy"}
+]

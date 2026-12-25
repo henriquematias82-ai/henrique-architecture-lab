@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-12-25T01:17:19.581739+00:00",
+  "python": "3.12.16",
+  "mode": "local synthetic fixtures; no service calls",
+  "sha256": {
+    ".gitignore": "38a625724da0ddb71534a40209fb31465260661d585f7f9c5581608d635ea175",
+    "README.md": "fcd8d9cd1452c4fc6a647c067452b649e6b611b3f5655100ae94e99264c25ff0",
+    "cases/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/agentic/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/agentic/fixtures/authors/regression.py": "04e8d46fabd1c8bc565840e9eb4f2db0794973040f492ea5952dc712d475795e",
+    "cases/agentic/fixtures/authors/valid.py": "266c3c8d9561eeb7282598628463d1a444c64895e31c5ba0e28d0775710a2026",
+    "cases/agentic/fixtures/baseline/acceptance_tests.py": "fe481de7839a184c341dc9ba0988a29158628a9413d51904a1a330e164703e7f",
+    "cases/agentic/fixtures/baseline/approval.py": "ba44cad4aeb8002d2a49d230bb7be3171e44580a15bafad6a9fbf8bba8e6f895",
+    "cases/agentic/fixtures/baseline/requirement.md": "432459ae6c9cbb90448f54a6cc36e921763d467264cc6b88f9d83c94d6883c04",
+    "cases/agentic/harness.py": "70626fb27f2e939297e00d7c60ef6600ab961a1b615279acfeebda34068f4e79",
+    "cases/governance/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/governance/inventory.json": "c921a3c90e61eb1b2a7c20bf60624c5a957ee658dbeffed982605e89e8ec320c",
+    "cases/governance/policy.py": "0a3ae69bec370dcf0694781cd986197ba3d537cc57308f689023b68ceeb2c740",
+    "docs/01-governance.md": "03c29d6c5cac75e0725ea2dbee302b6350e851419caecf596b0fe2d1966741f7",
+    "docs/02-agentic-delivery.md": "a5e5c34027dca0782ca1555fa6f6a9dffc1be9c2b9da20112315f639d117a21d",
+    "docs/README.pt-BR.md": "03cdc1696c6930821354bdd87049eb4e94675ba43a332270b13c25c33ed7bcf3",
+    "docs/evidence.md": "b6551a87f27a4bbadcfe8b0e36c890ae1baf0d1b2329204ca81283b2f9219cd0",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_agentic.py": "0750f9e500d9aa5dc2e437a13de27f0aad3c39337bbbf5d40b2901c0ce7f4950",
+    "tests/test_governance.py": "53ba3114f70438fcd6a0d90473ff39570c0f96827407135a72b07748377e2bfd"
+  }
+}

@@ -1,0 +1,22 @@
+test_baseline_protected_across_runs (tests.test_agentic.AgenticTests.test_baseline_protected_across_runs) ... ok
+test_extra_file_gate (tests.test_agentic.AgenticTests.test_extra_file_gate) ... ok
+test_missing_file_gate (tests.test_agentic.AgenticTests.test_missing_file_gate) ... ok
+test_no_change_not_accepted (tests.test_agentic.AgenticTests.test_no_change_not_accepted) ... ok
+test_regression_rejected (tests.test_agentic.AgenticTests.test_regression_rejected) ... ok
+test_tampering_rejected_before_execution (tests.test_agentic.AgenticTests.test_tampering_rejected_before_execution) ... ok
+test_unknown_scenario (tests.test_agentic.AgenticTests.test_unknown_scenario) ... ok
+test_valid_candidate_accepted (tests.test_agentic.AgenticTests.test_valid_candidate_accepted) ... ok
+test_duplicate_id_rejected (tests.test_governance.GovernanceTests.test_duplicate_id_rejected) ... ok
+test_fixture_expected_findings (tests.test_governance.GovernanceTests.test_fixture_expected_findings) ... ok
+test_healthy_control (tests.test_governance.GovernanceTests.test_healthy_control) ... ok
+test_input_unchanged (tests.test_governance.GovernanceTests.test_input_unchanged) ... ok
+test_invalid_environment_rejected (tests.test_governance.GovernanceTests.test_invalid_environment_rejected) ... ok
+test_missing_status_rejected (tests.test_governance.GovernanceTests.test_missing_status_rejected) ... ok
+test_non_boolean_rejected (tests.test_governance.GovernanceTests.test_non_boolean_rejected) ... ok
+test_order_deterministic (tests.test_governance.GovernanceTests.test_order_deterministic) ... ok
+test_unknown_is_not_healthy (tests.test_governance.GovernanceTests.test_unknown_is_not_healthy) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.189s
+
+OK

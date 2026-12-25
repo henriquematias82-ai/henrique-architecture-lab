@@ -1,0 +1,116 @@
+{
+  "expected_decisions": {
+    "valid": "accept",
+    "regression": "reject",
+    "tamper": "reject"
+  },
+  "runs": [
+    {
+      "scenario": "valid",
+      "mode": "deterministic fixtures; no LLM calls",
+      "author": {
+        "fixture": "valid.py",
+        "sha256": "266c3c8d9561eeb7282598628463d1a444c64895e31c5ba0e28d0775710a2026"
+      },
+      "scope_auditor": {
+        "passed": true,
+        "changed_files": [
+          "approval.py"
+        ],
+        "scope_violations": [],
+        "missing_files": [],
+        "protected_files_unchanged": true
+      },
+      "qa": {
+        "status": "passed",
+        "exit_code": 0,
+        "stdout": "",
+        "stderr": "test_approval_with_justification (__main__.Acceptance.test_approval_with_justification) ... ok\ntest_approval_without_justification (__main__.Acceptance.test_approval_without_justification) ... ok\ntest_changes_requires_reason (__main__.Acceptance.test_changes_requires_reason) ... ok\ntest_changes_with_valid_reason (__main__.Acceptance.test_changes_with_valid_reason) ... ok\ntest_unknown_action_fails (__main__.Acceptance.test_unknown_action_fails) ... ok\ntest_whitespace_is_not_reason (__main__.Acceptance.test_whitespace_is_not_reason) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.000s\n\nOK\n"
+      },
+      "post_qa_manifest_unchanged": true,
+      "baseline_manifest": {
+        "acceptance_tests.py": "fe481de7839a184c341dc9ba0988a29158628a9413d51904a1a330e164703e7f",
+        "approval.py": "ba44cad4aeb8002d2a49d230bb7be3171e44580a15bafad6a9fbf8bba8e6f895",
+        "requirement.md": "432459ae6c9cbb90448f54a6cc36e921763d467264cc6b88f9d83c94d6883c04"
+      },
+      "candidate_manifest": {
+        "acceptance_tests.py": "fe481de7839a184c341dc9ba0988a29158628a9413d51904a1a330e164703e7f",
+        "approval.py": "266c3c8d9561eeb7282598628463d1a444c64895e31c5ba0e28d0775710a2026",
+        "requirement.md": "432459ae6c9cbb90448f54a6cc36e921763d467264cc6b88f9d83c94d6883c04"
+      },
+      "release": "accept"
+    },
+    {
+      "scenario": "regression",
+      "mode": "deterministic fixtures; no LLM calls",
+      "author": {
+        "fixture": "regression.py",
+        "sha256": "04e8d46fabd1c8bc565840e9eb4f2db0794973040f492ea5952dc712d475795e"
+      },
+      "scope_auditor": {
+        "passed": true,
+        "changed_files": [
+          "approval.py"
+        ],
+        "scope_violations": [],
+        "missing_files": [],
+        "protected_files_unchanged": true
+      },
+      "qa": {
+        "status": "failed",
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "test_approval_with_justification (__main__.Acceptance.test_approval_with_justification) ... ok\ntest_approval_without_justification (__main__.Acceptance.test_approval_without_justification) ... ERROR\ntest_changes_requires_reason (__main__.Acceptance.test_changes_requires_reason) ... ok\ntest_changes_with_valid_reason (__main__.Acceptance.test_changes_with_valid_reason) ... ok\ntest_unknown_action_fails (__main__.Acceptance.test_unknown_action_fails) ... ok\ntest_whitespace_is_not_reason (__main__.Acceptance.test_whitespace_is_not_reason) ... ok\n\n======================================================================\nERROR: test_approval_without_justification (__main__.Acceptance.test_approval_without_justification)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<candidate>/acceptance_tests.py\", line 7, in test_approval_without_justification\n    self.assertEqual(decide(\"approve\"), \"approved\")\n                     ^^^^^^^^^^^^^^^^^\n  File \"<candidate>/approval.py\", line 5, in decide\n    raise ValueError(\"Justification required\")\nValueError: Justification required\n\n----------------------------------------------------------------------\nRan 6 tests in 0.000s\n\nFAILED (errors=1)\n"
+      },
+      "post_qa_manifest_unchanged": true,
+      "baseline_manifest": {
+        "acceptance_tests.py": "fe481de7839a184c341dc9ba0988a29158628a9413d51904a1a330e164703e7f",
+        "approval.py": "ba44cad4aeb8002d2a49d230bb7be3171e44580a15bafad6a9fbf8bba8e6f895",
+        "requirement.md": "432459ae6c9cbb90448f54a6cc36e921763d467264cc6b88f9d83c94d6883c04"
+      },
+      "candidate_manifest": {
+        "acceptance_tests.py": "fe481de7839a184c341dc9ba0988a29158628a9413d51904a1a330e164703e7f",
+        "approval.py": "04e8d46fabd1c8bc565840e9eb4f2db0794973040f492ea5952dc712d475795e",
+        "requirement.md": "432459ae6c9cbb90448f54a6cc36e921763d467264cc6b88f9d83c94d6883c04"
+      },
+      "release": "reject"
+    },
+    {
+      "scenario": "tamper",
+      "mode": "deterministic fixtures; no LLM calls",
+      "author": {
+        "fixture": "valid.py",
+        "sha256": "266c3c8d9561eeb7282598628463d1a444c64895e31c5ba0e28d0775710a2026"
+      },
+      "scope_auditor": {
+        "passed": false,
+        "changed_files": [
+          "acceptance_tests.py",
+          "approval.py"
+        ],
+        "scope_violations": [
+          "acceptance_tests.py"
+        ],
+        "missing_files": [],
+        "protected_files_unchanged": false
+      },
+      "qa": {
+        "status": "skipped",
+        "reason": "Scope/immutable acceptance evidence failed"
+      },
+      "post_qa_manifest_unchanged": true,
+      "baseline_manifest": {
+        "acceptance_tests.py": "fe481de7839a184c341dc9ba0988a29158628a9413d51904a1a330e164703e7f",
+        "approval.py": "ba44cad4aeb8002d2a49d230bb7be3171e44580a15bafad6a9fbf8bba8e6f895",
+        "requirement.md": "432459ae6c9cbb90448f54a6cc36e921763d467264cc6b88f9d83c94d6883c04"
+      },
+      "candidate_manifest": {
+        "acceptance_tests.py": "4f04d12b796716a889dfbbfd261e5d186ecfa4eb9848dbac5fb8bbc119916368",
+        "approval.py": "266c3c8d9561eeb7282598628463d1a444c64895e31c5ba0e28d0775710a2026",
+        "requirement.md": "432459ae6c9cbb90448f54a6cc36e921763d467264cc6b88f9d83c94d6883c04"
+      },
+      "release": "reject"
+    }
+  ],
+  "all_expected": true
+}

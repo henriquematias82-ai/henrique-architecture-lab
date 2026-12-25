@@ -1,0 +1,60 @@
+{
+  "policy": "sample-corporate-policy-v1",
+  "resources": 7,
+  "resources_with_findings": 4,
+  "findings_by_severity": {
+    "critical": 1,
+    "high": 3,
+    "review": 2
+  },
+  "findings": [
+    {
+      "resource_id": "APP-DEMO-002",
+      "environment": "DEV",
+      "rule": "SHARE-01",
+      "severity": "high",
+      "recommended_action": "Review broad sharing against the development access policy."
+    },
+    {
+      "resource_id": "FLOW-DEMO-003",
+      "environment": "PROD",
+      "rule": "ALM-01",
+      "severity": "high",
+      "recommended_action": "Review solution packaging and controlled promotion."
+    },
+    {
+      "resource_id": "FLOW-DEMO-003",
+      "environment": "PROD",
+      "rule": "CONN-01",
+      "severity": "critical",
+      "recommended_action": "Investigate connection and flow history; no execution failure inferred."
+    },
+    {
+      "resource_id": "FLOW-DEMO-003",
+      "environment": "PROD",
+      "rule": "OWN-01",
+      "severity": "high",
+      "recommended_action": "Verify current owner, connection identity and continuity plan."
+    },
+    {
+      "resource_id": "FLOW-DEMO-004",
+      "environment": "HOMO",
+      "rule": "EVID-04",
+      "severity": "review",
+      "recommended_action": "Collect connection evidence before declaring healthy."
+    },
+    {
+      "resource_id": "FLOW-DEMO-005",
+      "environment": "PROD",
+      "rule": "CONN-02",
+      "severity": "review",
+      "recommended_action": "Assess disabled resource before reactivation."
+    }
+  ],
+  "limitations": [
+    "Synthetic input; not a tenant audit.",
+    "No changes to resources; findings require human validation.",
+    "Connection health is not execution-history evidence."
+  ],
+  "input_sha256": "c921a3c90e61eb1b2a7c20bf60624c5a957ee658dbeffed982605e89e8ec320c"
+}
