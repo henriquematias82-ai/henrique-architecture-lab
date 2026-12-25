@@ -40,3 +40,9 @@ The valid candidate passes both the scope and acceptance checks. The regression 
 These are deterministic fixtures, not a benchmark of live language models and not a reproduction of the corporate application. The next experiment is to run real provider adapters against an isolated synthetic task, measure the full cost including retries and human review, and report cost per accepted change.
 
 **AI-assisted engineering is not about how much code an agent writes. It is about the ability to demonstrate that what changed is what was requested, and that what already worked still works.**
+
+## Related research
+
+A retrospective documentary study of seven Power Platform applications examining the evolution of AI-assisted software engineering towards an agentic factory. Open-access preprint, not peer-reviewed.
+
+Matias, H. (2026). *Da prática individual à fábrica agêntica: evolução de uma metodologia adaptativa de engenharia de software low-code assistida por inteligência artificial*. Preprint, Zenodo. https://doi.org/10.5281/zenodo.25618762
