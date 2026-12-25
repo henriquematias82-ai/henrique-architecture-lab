@@ -30,3 +30,9 @@ Os resultados estão em [evidence](../evidence/). O [relatório metodológico](e
 ## Limites
 
 O inventário é sintético; as políticas não são regras universais de licenciamento e segurança da Microsoft. A esteira usa candidatos/fixtures determinísticos, não chama Claude, GPT ou Gemini e não é um benchmark entre modelos. O executor não é isolamento seguro para código arbitrário. Nenhum código de cliente, dados corporativos, credencial ou alegação de ROI foi incluído.
+
+## Publicação científica relacionada
+
+Estudo documental retrospectivo de sete aplicações Power Platform, sobre a evolução da engenharia de software assistida por IA para uma fábrica de agentes. Preprint de acesso aberto, ainda não revisado por pares.
+
+Matias, H. (2026). *Da prática individual à fábrica agêntica: evolução de uma metodologia adaptativa de engenharia de software low-code assistida por inteligência artificial*. Preprint, Zenodo. https://doi.org/10.5281/zenodo.25618762
